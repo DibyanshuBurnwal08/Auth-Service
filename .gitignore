@@ -33,5 +33,8 @@ build/
 .vscode/
 
 # Ignore Spring Boot configuration files containing secrets
-  src/main/resources/application.properties
+src/main/resources/application.properties
+
+# Ignore local enviornment file
+.env
 
